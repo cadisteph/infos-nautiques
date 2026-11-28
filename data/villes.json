@@ -80,7 +80,7 @@
         "latitude": 49.8672,
         "longitude": 0.7082,
         "webcams": [
-            {"titre": "🌊 Veulette-Sur-Mer", "url": "https://www.vision-environnement.com/webcam/france/normandie/2-veulettes-sur-mer"}
+            {"titre": "🌊 Veulette-Sur-Mer", "url": "https://www.vision-environnement.com/webcam/france/normandie/2-veulettes-sur-mer"},
             {"titre": "🏖️ PLage / Casino", "url": "https://www.vision-environnement.com/webcam/france/normandie/546-saint-valery-en-caux-casino"}
         ],
         "maree": {
