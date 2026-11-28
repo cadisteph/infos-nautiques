@@ -33,6 +33,7 @@
         "webcams": [
             {"titre": "🚢 Antifer - Plage de St-Jouin", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-saint-jouin-bruneval"},
             {"titre": "🏖️ Plage d'Étretat (Amont)", "url": "https://www.skaping.com/etretat/video/falaise-amont"},
+            {"titre": "🏖️ Plage d'Étretat (Centre)", "url": "https://www.viewsurf.com/univers/surf/vue/17578-france-haute-normandie-etretat-etretat-sud"},
             {"titre": "🏖️ Plage d'Étretat (Aval)", "url": "https://www.skaping.com/etretat/video/falaise-aval"}
         ],
         "maree": {
@@ -81,7 +82,8 @@
         "longitude": 0.7082,
         "webcams": [
             {"titre": "🌊 Veulette-Sur-Mer", "url": "https://www.vision-environnement.com/webcam/france/normandie/2-veulettes-sur-mer"},
-            {"titre": "🏖️ PLage / Casino", "url": "https://www.vision-environnement.com/webcam/france/normandie/546-saint-valery-en-caux-casino"}
+            {"titre": "🏖️ Plage / Casino", "url": "https://www.vision-environnement.com/webcam/france/normandie/546-saint-valery-en-caux-casino"},
+            {"titre": "🌊 Veulette-Sur-Mer", "url": "https://www.vision-environnement.com/webcam/france/normandie/1-veules-les-roses"}
         ],
         "maree": {
             "datum": 4.70,
@@ -102,9 +104,12 @@
         "latitude": 49.9229,
         "longitude": 1.0775,
         "webcams": [
-            {"titre": "📸 Front de Mer & Pelouses", "url": "https://www.dieppetourisme.com/webcams/"},
-            {"titre": "⚓ Jetée du Port de Dieppe", "url": "https://viewsurf.com/univers/ville/vue/15878-france-haute-normandie-dieppe-jetee-du-port"},
-            {"titre": "🏄 Pourville-sur-Mer (Surf)", "url": "https://www.dieppetourisme.com/bouger/profiter-du-bord-de-mer/"}
+            {"titre": "🌊 St Aubin S/Mer", "url": "https://www.vision-environnement.com/webcam/france/normandie/41-staubin"},
+            {"titre": "🌊 Ste Marguerite S/Mer", "url": "https://www.vision-environnement.com/webcam/france/normandie/1847-sainte-marguerite-sur-mer"},
+            {"titre": "📸 Front de Mer & Pelouses", "url": "https://pv.viewsurf.com/712/Dieppe-Chateau?i=Mzk3Mjp1bmRlZmluZWQ"},
+            {"titre": "🔭 Sémaphore", "url": "https://pv.viewsurf.com/710/Dieppe-Semaphore?i=Mzk3MDp1bmRlZmluZWQ"},
+            {"titre": "⚓ Port / Plaisance", "url": "https://www.vision-environnement.com/webcam/france/normandie/1841-dieppe-ango"},
+            {"titre": "🏄 Pourville-sur-Mer", "url": "https://www.viewsurf.com/univers/surf/vue/12264-france-haute-normandie-pourville-live"}
         ],
         "maree": {
             "datum": 4.80,
