@@ -31,9 +31,9 @@
         "latitude": 49.7070,
         "longitude": 0.2057,
         "webcams": [
+            {"titre": "📸 Falaises d'Étretat (Panoramique)", "url": "https://www.skaping.com/etretat/falaises"},
+            {"titre": "🌊 Plage d'Étretat (Vue Basse)", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-plage-detretat/"},
             {"titre": "🚢 Port d'Antifer / Saint-Jouin", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-saint-jouin-bruneval/"}
-            {"titre": "🏖️ Falaises d'Étretat (Panoramique)", "url": "https://www.skaping.com/etretat/falaises/"},
-            {"titre": "🏖️ Plage d'Étretat (Vue Basse)", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-plage-detretat/"},
         ],
         "maree": {
             "datum": 5.30,
