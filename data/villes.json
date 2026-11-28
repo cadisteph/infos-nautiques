@@ -56,7 +56,8 @@
         "latitude": 49.7578,
         "longitude": 0.3746,
         "webcams": [
-            {"titre": "⚓ Entrée du Port & Plage", "url": "https://www.vision-environnement.com/en/webcam/france/normandy/1361-fecamp/"},
+            {"titre": "🏖️ Plage d'Yport", "url": "https://www.vision-environnement.com/en/webcam/france/normandy/3407-yport/"},
+            {"titre": "⚓ Entrée du Port & 🏖️ Plage", "url": "https://www.vision-environnement.com/en/webcam/france/normandy/1361-fecamp/"},
             {"titre": "⛵ Port de Plaisance (H-24)", "url": "https://dielette.fr/webcam-fecamp-en-direct/"}
         ],
         "maree": {
