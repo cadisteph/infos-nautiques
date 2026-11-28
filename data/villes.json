@@ -31,9 +31,9 @@
         "latitude": 49.7070,
         "longitude": 0.2057,
         "webcams": [
-            {"titre": "🚢 Port d'Antifer / Saint-Jouin", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-saint-jouin-bruneval/"}
             {"titre": "🏖️ Plage d'Étretat (Aval)", "url": "https://www.skaping.com/etretat/video/falaise-aval"},
             {"titre": "🏖️ Plage d'Étretat (Amont)", "url": "https://www.skaping.com/etretat/video/falaise-amont"},
+            {"titre": "🚢 Port d'Antifer / Saint-Jouin", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-saint-jouin-bruneval/"}
         ],
         "maree": {
             "datum": 5.30,
@@ -56,8 +56,8 @@
         "latitude": 49.7578,
         "longitude": 0.3746,
         "webcams": [
-            {"titre": "⚓ Entrée du Port & Phares", "url": "https://fr.worldcam.eu/webcams/europe/france/18218-fecamp-phares"},
-            {"titre": "⛵ Port de Plaisance (Live)", "url": "https://dielette.fr/webcam-fecamp-en-direct/"}
+            {"titre": "⚓ Entrée du Port & Plage", "url": "https://www.vision-environnement.com/en/webcam/france/normandy/1361-fecamp/"},
+            {"titre": "⛵ Port de Plaisance (H-24)", "url": "https://dielette.fr/webcam-fecamp-en-direct/"}
         ],
         "maree": {
             "datum": 4.60,
