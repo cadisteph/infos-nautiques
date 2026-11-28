@@ -5,10 +5,10 @@
         "latitude": 49.4862,
         "longitude": 0.0825,
         "webcams": [
-            {"titre": "🏖️ Plage du Havre", "url": "https://www.lehavre.fr/webcams"},
-            {"titre": "⚓ Entrée du Port (MuMa)", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-muma-entree-du-port-du-le-havre/"},
+            {"titre": "⚓ Entrée du Port (MuMa)", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-le-havre-muma-port/"},
+            {"titre": "🏖️ Plage du Havre", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-le-havre-office-de-tourisme/"},
             {"titre": "⛵ Sainte-Adresse (Littoral)", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-sainte-adresse-le-havre/"},
-            {"titre": "🔭 Cap de la Hève (Bout du Monde)", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-le-bout-du-monde-cap-de-la-heve-sainte-adresse/"}
+            {"titre": "🔭 Cap de la Hève (Bout du Monde)", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-le-bout-du-monde-cap-de-la-heve/"}
         ],
         "insee": "76351"
     },
@@ -18,9 +18,8 @@
         "latitude": 49.7120,
         "longitude": 0.1980,
         "webcams": [
-            {"titre": "📸 Falaises d'Étretat (Panoramique)", "url": "https://www.skaping.com/etretat/falaises"},
-            {"titre": "🌊 Plage d'Étretat (Vue Basse)", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-plage-detretat/"},
             {"titre": "🚢 Port d'Antifer / Saint-Jouin", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-saint-jouin-bruneval/"}
+            {"titre": "🌊 Plage d'Étretat (Vue Basse Amont / Aval)", "url": "https://www.lehavreseinemetropole.fr/webcams-des-falaises-detretat-amont-et-aval"},
         ],
         "insee": "76254"
     },
