@@ -32,8 +32,8 @@
         "longitude": 0.2057,
         "webcams": [
             {"titre": "🚢 Port d'Antifer / Saint-Jouin", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-saint-jouin-bruneval/"}
-            {"titre": "🏖️ Plage d'Étretat (Aval)", "url": "https://www.skaping.com/etretat/video/falaise-aval"},
-            {"titre": "🏖️ Plage d'Étretat (Amont)", "url": "https://www.skaping.com/etretat/video/falaise-amont"},
+            {"titre": "🏖️ Plage d'Étretat (Aval)", "url": "https://www.skaping.com/etretat/video/falaise-aval/"},
+            {"titre": "🏖️ Plage d'Étretat (Amont)", "url": "https://www.skaping.com/etretat/video/falaise-amont/"},
         ],
         "maree": {
             "datum": 5.30,
