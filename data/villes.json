@@ -31,8 +31,8 @@
         "latitude": 49.7070,
         "longitude": 0.2057,
         "webcams": [
-            {"titre": "🏖️ Plage d'Étretat (Aval)", "url": "https://www.skaping.com/etretat/video/falaise-aval"},
-            {"titre": "🏖️ Plage d'Étretat (Amont)", "url": "https://www.skaping.com/etretat/video/falaise-amont"},
+            {"titre": "📸 Falaises d'Étretat (Panoramique)", "url": "https://www.skaping.com/etretat/video/falaise-aval"},
+            {"titre": "🌊 Plage d'Étretat (Vue Basse)", "url": "https://www.skaping.com/etretat/video/falaise-amont"},
             {"titre": "🚢 Port d'Antifer / Saint-Jouin", "url": "https://lehavre-etretat-tourisme.tv/webcams/webcam-saint-jouin-bruneval/"}
         ],
         "maree": {
