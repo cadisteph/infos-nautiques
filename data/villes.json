@@ -105,11 +105,13 @@
         "longitude": 1.0775,
         "webcams": [
             {"titre": "🌊 St Aubin S/Mer", "url": "https://www.vision-environnement.com/webcam/france/normandie/41-staubin"},
+            {"titre": "🌊 Quiberville S/Mer", "url": "https://viewsurf.com/univers/surf/vue/19256-france-haute-normandie-quiberville-la-plage-de-quiberville-live"},
             {"titre": "🌊 Ste Marguerite S/Mer", "url": "https://www.vision-environnement.com/webcam/france/normandie/1847-sainte-marguerite-sur-mer"},
             {"titre": "📸 Front de Mer & Pelouses", "url": "https://pv.viewsurf.com/712/Dieppe-Chateau?i=Mzk3Mjp1bmRlZmluZWQ"},
             {"titre": "🔭 Sémaphore", "url": "https://pv.viewsurf.com/710/Dieppe-Semaphore?i=Mzk3MDp1bmRlZmluZWQ"},
             {"titre": "⚓ Port / Plaisance", "url": "https://www.youtube.com/watch?v=uc6B5YWRM4A"},
-            {"titre": "🏄 Pourville-sur-Mer", "url": "https://www.viewsurf.com/univers/surf/vue/12264-france-haute-normandie-pourville-live"}
+            {"titre": "🏄 Pourville-sur-Mer (1)", "url": "https://www.viewsurf.com/univers/surf/vue/12264-france-haute-normandie-pourville-live"},
+            {"titre": "🏄 Pourville-sur-Mer (2)", "url": "https://viewsurf.com/univers/surf/vue/12260-france-haute-normandie-pourville-panoramique-video"}
         ],
         "maree": {
             "datum": 4.80,
@@ -152,7 +154,7 @@
         "latitude": 49.4893,
         "longitude": 0.5727,
         "webcams": [
-            {"titre": "🚢 Port Jérôme (Trafic Seine)", "url": "https://www.haropaport.com"}
+            {"titre": "🚢 Port Jérôme (Pas de WebCam)", "url": "https://www.oxygenedrone.com/webcam/"}
         ],
         "maree": null
     },
@@ -162,7 +164,7 @@
         "latitude": 49.5274,
         "longitude": 0.7263,
         "webcams": [
-            {"titre": "🌊 Esplanade & Boucle de la Seine", "url": "https://www.rives-en-seine.fr/decouvrir/tourisme/webcam/"}
+            {"titre": "🚢 Esplanade & Boucle de la Seine", "url": "https://www.entreseineetmer.com/sejourner/en-live/"}
         ],
         "maree": null
     },
@@ -172,7 +174,7 @@
         "latitude": 49.4869,
         "longitude": 0.8169,
         "webcams": [
-            {"titre": "🚢 Berges du Trait (Radar)", "url": "https://fr.windfinder.com/webcams/caudebec_en_caux_normandy_france"}
+            {"titre": "🚢 Le Trait (Pas de WebCam)", "url": "https://www.oxygenedrone.com/webcam/"}
         ],
         "maree": null
     },
@@ -182,7 +184,7 @@
         "latitude": 49.4833,
         "longitude": 0.8767,
         "webcams": [
-            {"titre": "⛴️ Passage du Bac de Duclair", "url": "https://fr.worldcam.eu/webcams/europe/france/26246-caudebec-en-caux-seine"}
+            {"titre": "🚢 Duclair (Pas de WebCam)", "url": "https://www.oxygenedrone.com/webcam/"}
         ],
         "maree": null
     },
@@ -192,7 +194,7 @@
         "latitude": 49.3568,
         "longitude": 1.0065,
         "webcams": [
-            {"titre": "🚢 Zone Portuaire & Radoub", "url": "https://www.haropaport.com"}
+            {"titre": "🚢 Gd Couronne (Pas de WebCam)", "url": "https://www.oxygenedrone.com/webcam/"}
         ],
         "maree": null
     },
@@ -202,7 +204,7 @@
         "latitude": 49.4431,
         "longitude": 1.0993,
         "webcams": [
-            {"titre": "🌉 Pont Flaubert & Quais", "url": "https://www.meteoblue.com/fr/meteo/webcams/rouen_france_2982652"}
+            {"titre": "🚢 Rouen (Pas de WebCam)", "url": "https://www.oxygenedrone.com/webcam/"}
         ],
         "maree": null
     },
@@ -212,7 +214,7 @@
         "latitude": 49.2866,
         "longitude": 1.0022,
         "webcams": [
-            {"titre": "🌊 Boucle d'Elbeuf (Vue Fleuve)", "url": "https://www.meteoblue.com/fr/meteo/webcams/rouen_france_2982652"}
+            {"titre": "🚢 Elbeuf (Pas de WebCam)", "url": "https://www.oxygenedrone.com/webcam/"}
         ],
         "maree": null
     }
