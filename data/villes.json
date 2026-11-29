@@ -83,7 +83,7 @@
         "webcams": [
             {"titre": "🌊 Veulette-Sur-Mer", "url": "https://www.vision-environnement.com/webcam/france/normandie/2-veulettes-sur-mer"},
             {"titre": "🏖️ Plage / Casino", "url": "https://www.vision-environnement.com/webcam/france/normandie/546-saint-valery-en-caux-casino"},
-            {"titre": "🌊 Veules-Les*Roses", "url": "https://www.vision-environnement.com/webcam/france/normandie/1-veules-les-roses"}
+            {"titre": "🌊 Veules-Les-Roses", "url": "https://cote-albatre-tourisme.fr/front-de-mer-de-veules-les-roses/"}
         ],
         "maree": {
             "datum": 4.70,
@@ -108,7 +108,7 @@
             {"titre": "🌊 Ste Marguerite S/Mer", "url": "https://www.vision-environnement.com/webcam/france/normandie/1847-sainte-marguerite-sur-mer"},
             {"titre": "📸 Front de Mer & Pelouses", "url": "https://pv.viewsurf.com/712/Dieppe-Chateau?i=Mzk3Mjp1bmRlZmluZWQ"},
             {"titre": "🔭 Sémaphore", "url": "https://pv.viewsurf.com/710/Dieppe-Semaphore?i=Mzk3MDp1bmRlZmluZWQ"},
-            {"titre": "⚓ Port / Plaisance", "url": "https://www.vision-environnement.com/webcam/france/normandie/1841-dieppe-ango"},
+            {"titre": "⚓ Port / Plaisance", "url": "https://www.youtube.com/watch?v=uc6B5YWRM4A"},
             {"titre": "🏄 Pourville-sur-Mer", "url": "https://www.viewsurf.com/univers/surf/vue/12264-france-haute-normandie-pourville-live"}
         ],
         "maree": {
@@ -130,7 +130,9 @@
         "latitude": 50.0586,
         "longitude": 1.3754,
         "webcams": [
-            {"titre": "🌊 Vue des Falaises du Tréport", "url": "https://www.seine-maritime-tourisme.com"}
+            {"titre": "🏖️ Plage Criel S/Mer", "url": "https://www.youtube.com/watch?v=QZY71EvKuPM"},
+            {"titre": "🏖️ Plage du Tréport", "url": "https://www.youtube.com/watch?v=8bRtD3VVbLY"},
+            {"titre": "🏖️ Plage de Mers-Les-Bains", "url": "https://www.youtube.com/watch?v=Kq_9wTO0dhU"}
         ],
         "maree": {
             "datum": 4.90,
