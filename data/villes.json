@@ -83,7 +83,7 @@
         "webcams": [
             {"titre": "🌊 Veulette-Sur-Mer", "url": "https://www.vision-environnement.com/webcam/france/normandie/2-veulettes-sur-mer"},
             {"titre": "🏖️ Plage / Casino", "url": "https://www.vision-environnement.com/webcam/france/normandie/546-saint-valery-en-caux-casino"},
-            {"titre": "🌊 Veulette-Sur-Mer", "url": "https://www.vision-environnement.com/webcam/france/normandie/1-veules-les-roses"}
+            {"titre": "🌊 Veules-Les*Roses", "url": "https://www.vision-environnement.com/webcam/france/normandie/1-veules-les-roses"}
         ],
         "maree": {
             "datum": 4.70,
